@@ -71,8 +71,8 @@ const AuthLogin = ({ providers, csrfToken }: any) => {
     <>
       <Formik
         initialValues={{
-          email: 'matt@gmail.com',
-          password: 'matt',
+          email: '',
+          password: '',
           submit: null
         }}
         validationSchema={Yup.object().shape({
